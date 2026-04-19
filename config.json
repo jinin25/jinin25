@@ -1,0 +1,18 @@
+{
+  "query": "large language models",
+  "max_results": 15,
+  "paths": {
+    "raw_dir": "raw",
+    "wiki_dir": "wiki",
+    "gaps_dir": "gaps",
+    "shared_research": "shared_research.md"
+  },
+  "semantic_scholar": {
+    "enabled": false,
+    "api_key_env": "SEMANTIC_SCHOLAR_API_KEY"
+  },
+  "concepts": {
+    "top_k": 10,
+    "min_token_len": 4
+  }
+}
